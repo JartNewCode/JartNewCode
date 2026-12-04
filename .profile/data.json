@@ -1,5 +1,5 @@
 {
- "key": "2000d0dc",
+ "key": "c2d8663b",
  "stars": 3,
  "contributions": 15,
  "repos": 2,
@@ -109,9 +109,13 @@
    {
     "c": 0,
     "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
     "today": true
    },
-   null,
    null
   ]
  ],
