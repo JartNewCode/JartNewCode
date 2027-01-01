@@ -1,5 +1,5 @@
 {
- "key": "6152760",
+ "key": "af586ddc",
  "stars": 3,
  "contributions": 14,
  "repos": 2,
@@ -109,9 +109,13 @@
    {
     "c": 0,
     "day": 31,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null
   ]
  ],
